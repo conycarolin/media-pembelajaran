@@ -216,3 +216,17 @@ body{background:#fff}
 .bars .r div:first-child{font-weight:500}
 .card.bars .bar{height:7px}
 @media(max-width:900px){.uc,.uchip>.mut{display:none}.topik{columns:1;margin-left:0}.page{padding:18px}.side{width:240px}}
+
+/* Login di HP/tablet: tetap tampilkan logo + ilustrasi di atas form (sebelumnya disembunyikan) */
+@media(max-width:900px){
+  .login{grid-template-columns:1fr;min-height:100vh}
+  .login .left{display:flex;padding:24px 20px 8px;gap:8px;justify-content:flex-start}
+  .login .hero{max-width:280px;margin:0 auto}
+  .login .quote{display:none}
+  .login .right{padding:20px 20px 32px;align-items:flex-start}
+}
+@media(max-width:520px){
+  .login .left{padding:20px 16px 4px}
+  .login .hero{max-width:220px}
+  .login .right{padding:16px 16px 28px}
+}
